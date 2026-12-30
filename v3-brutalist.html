@@ -163,6 +163,11 @@ footer{background:#000;color:#fafaf7;padding:40px 48px}
 .footer-inner a{color:#c7c7c2;margin-right:20px}
 .footer-inner a:hover{color:#ff4d00}
 
+@media (max-width:400px){
+.hero-left{padding:48px 24px;border-right:none}
+.hero-right{padding-inline:24px}
+.hero h1{font-size:clamp(2.25rem,12vw,3rem)}
+}
 @media (max-width:768px){
 .hero-inner,.problem-grid,.steps-grid,.stats-grid,.pricing-grid{grid-template-columns:1fr}
 .hero-right,.problem-col,.step,.price{border-right:none;border-bottom:2px solid #000}
